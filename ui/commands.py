@@ -1,13 +1,19 @@
 from __future__ import annotations
 
 _commands: dict[str, str] = {
-    "/info": "monitor system resources in real-time",
-    "/search": "search the web from your terminal!",
-    "/obfuscate": "obfuscate python code",
-    "/api": "test REST APIs with persistence",
+    "/api": "test REST APIs",
+    "/clone": "clone websites locally",
     "/codec": "encode, decode, hash and generate passwords",
+    "/dns": "DNS record lookup",
+    "/info": "monitor your systems resources in real-time",
+    "/ip": "IP and domain intelligence lookup",
+    "/obfuscate": "obfuscate python code",
     "/qr": "generate QR codes from text or URLs",
+    "/search": "search the web from your terminal!",
     "/theme": "change app theme and colors",
+    "/username": "check username across platforms",
+    "/webhook": "spam and delete Discord webhooks",
+    "/whois": "domain registration lookup",
 }
 
 

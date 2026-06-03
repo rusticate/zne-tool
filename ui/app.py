@@ -92,14 +92,38 @@ class zneapp(App):
             from ui.screens.api_screen import _apiscreen
 
             self.push_screen(_apiscreen())
+        elif raw == "/webhook":
+            from ui.screens.webhook_screen import _webhookscreen
+
+            self.push_screen(_webhookscreen())
         elif raw == "/codec":
             from ui.screens.codec_screen import _codecscreen
 
             self.push_screen(_codecscreen())
+        elif raw == "/ip":
+            from ui.screens.ip_screen import _ipscreen
+
+            self.push_screen(_ipscreen())
+        elif raw == "/dns":
+            from ui.screens.dns_screen import _dnsscreen
+
+            self.push_screen(_dnsscreen())
+        elif raw == "/whois":
+            from ui.screens.whois_screen import _whoisscreen
+
+            self.push_screen(_whoisscreen())
+        elif raw == "/username":
+            from ui.screens.username_screen import _usernamescreen
+
+            self.push_screen(_usernamescreen())
         elif raw == "/qr":
             from ui.screens.qr_screen import _qrscreen
 
             self.push_screen(_qrscreen())
+        elif raw == "/clone":
+            from ui.screens.clone_screen import _clonescreen
+
+            self.push_screen(_clonescreen())
         elif raw == "/theme":
             from ui.screens.theme_screen import _themescreen
 

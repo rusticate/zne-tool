@@ -1,0 +1,289 @@
+_webhookscreen {
+    layout: vertical;
+    align: center middle;
+    background: $bg;
+}
+
+#webhook-header {
+    align: center top;
+    width: 100%;
+    height: auto;
+    margin: 1 0 0 0;
+}
+
+#webhook-header > Label {
+    align: center top;
+    width: 100%;
+    text-align: center;
+}
+
+#webhook-subtitle {
+    width: 100%;
+    text-align: center;
+    color: $accent2;
+    text-style: bold;
+    margin: 0 0 1 0;
+}
+
+#webhook-body {
+    width: 100%;
+    height: 1fr;
+    padding: 0 2;
+    scrollbar-size: 1 1;
+}
+
+#webhook-urls-label {
+    width: 100%;
+    color: $muted-2;
+    text-style: bold;
+    margin-bottom: 0;
+}
+
+#webhook-urls {
+    width: 100%;
+    height: 5;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+    margin-bottom: 1;
+}
+
+#webhook-urls:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#webhook-urls .textarea--placeholder {
+    color: $muted;
+}
+
+#webhook-content {
+    width: 100%;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+    margin-bottom: 1;
+}
+
+#webhook-content:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#webhook-content .input--placeholder {
+    color: $muted;
+}
+
+#webhook-name-url {
+    width: 100%;
+    height: 3;
+    margin-bottom: 1;
+}
+
+#webhook-config-row {
+    width: 100%;
+    height: 3;
+    margin-bottom: 1;
+}
+
+#webhook-username {
+    width: 1fr;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+}
+
+#webhook-username:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#webhook-username .input--placeholder {
+    color: $muted;
+}
+
+#webhook-avatar {
+    width: 1fr;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+}
+
+#webhook-avatar:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#webhook-avatar .input--placeholder {
+    color: $muted;
+}
+
+#webhook-name {
+    width: 1fr;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+}
+
+#webhook-name:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#webhook-name .input--placeholder {
+    color: $muted;
+}
+
+#webhook-thread-id {
+    width: 1fr;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+}
+
+#webhook-thread-id:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#webhook-thread-id .input--placeholder {
+    color: $muted;
+}
+
+#webhook-settings-label {
+    width: 100%;
+    color: $muted-2;
+    text-style: bold;
+    margin-top: 1;
+    margin-bottom: 0;
+}
+
+#webhook-settings-row {
+    width: 100%;
+    height: 5;
+    margin-bottom: 1;
+}
+
+#webhook-count-group,
+#webhook-delay-group,
+#webhook-concurrency-group {
+    width: 1fr;
+    height: 100%;
+}
+
+#webhook-count-label,
+#webhook-delay-label,
+#webhook-concurrency-label {
+    color: $muted-2;
+    text-style: bold;
+    margin-bottom: 0;
+    height: 1;
+}
+
+#webhook-count,
+#webhook-delay,
+#webhook-concurrency {
+    width: 100%;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+}
+
+#webhook-count:focus,
+#webhook-delay:focus,
+#webhook-concurrency:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#webhook-count .input--placeholder,
+#webhook-delay .input--placeholder,
+#webhook-concurrency .input--placeholder {
+    color: $muted;
+}
+
+#webhook-btn-row {
+    width: 100%;
+    height: 3;
+    margin-bottom: 1;
+}
+
+#webhook-spam {
+    background: $accent;
+    color: $btn-text;
+}
+
+#webhook-spam:hover {
+    background: $accent2;
+}
+
+#webhook-delete {
+    background: $btn-red;
+    color: $btn-text;
+}
+
+#webhook-delete:hover {
+    background: $hover;
+}
+
+#webhook-stop {
+    background: $border;
+    color: $btn-text;
+}
+
+#webhook-stop:hover {
+    background: $border-focus;
+}
+
+#webhook-save {
+    background: $btn-green;
+    color: $btn-text;
+}
+
+#webhook-save:hover {
+    background: $hover;
+}
+
+#webhook-load {
+    background: $input-bg;
+    color: $fg;
+}
+
+#webhook-load:hover {
+    background: $input-bg-focus;
+}
+
+#webhook-btn-row > Button {
+    margin: 0 1;
+}
+
+#webhook-data {
+    width: 100%;
+    margin-top: 1;
+    color: $output-text;
+}
+
+#webhook-footer {
+    dock: bottom;
+    width: 100%;
+    height: auto;
+    padding: 0 0 1 2;
+}
+
+#webhook-back-hint {
+    text-align: left;
+    color: $muted;
+}

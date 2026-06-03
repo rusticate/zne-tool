@@ -1,0 +1,119 @@
+_usernamescreen {
+    layout: vertical;
+    align: center middle;
+    background: $bg;
+}
+
+#username-header {
+    align: center top;
+    width: 100%;
+    height: auto;
+    margin: 1 0 0 0;
+}
+
+#username-header > Label {
+    align: center top;
+    width: 100%;
+    text-align: center;
+}
+
+#username-subtitle {
+    width: 100%;
+    text-align: center;
+    color: $accent2;
+    text-style: bold;
+    margin: 0 0 1 0;
+}
+
+#username-body {
+    width: 100%;
+    height: 1fr;
+    padding: 0 2;
+    scrollbar-size: 1 1;
+}
+
+#username-target-label {
+    width: 100%;
+    color: $muted-2;
+    text-style: bold;
+    margin-bottom: 0;
+}
+
+#username-target {
+    width: 100%;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+    margin-bottom: 1;
+}
+
+#username-target:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#username-target .input--placeholder {
+    color: $muted;
+}
+
+#username-opts-row {
+    width: 100%;
+    height: 5;
+    margin-bottom: 1;
+}
+
+#username-concurrency-group {
+    width: 20;
+    height: 100%;
+}
+
+#username-concurrency-label {
+    color: $muted-2;
+    text-style: bold;
+    margin-bottom: 0;
+    height: 1;
+}
+
+#username-concurrency {
+    width: 20;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+}
+
+#username-concurrency:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#username-btn-row {
+    width: 100%;
+    height: 3;
+    margin-bottom: 1;
+}
+
+#username-btn-row > Button {
+    margin: 0 1;
+}
+
+#username-output {
+    width: 100%;
+    margin-top: 1;
+    color: $output-text;
+}
+
+#username-footer {
+    dock: bottom;
+    width: 100%;
+    height: auto;
+    padding: 0 0 1 2;
+}
+
+#username-back-hint {
+    text-align: left;
+    color: $muted;
+}

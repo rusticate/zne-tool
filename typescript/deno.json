@@ -1,0 +1,50 @@
+{
+    "compilerOptions": {
+        "lib": ["deno.ns"],
+        "strict": true
+    },
+    "imports": {
+        "@std/fs": "jsr:@std/fs",
+        "@std/path": "jsr:@std/path",
+        "@std/async": "jsr:@std/async",
+        "@std/media-types": "jsr:@std/media-types",
+
+        "cheerio": "npm:cheerio",
+        "htmlparser2": "npm:htmlparser2",
+        "node-html-parser": "npm:node-html-parser",
+
+        "css-tree": "npm:css-tree",
+        "postcss": "npm:postcss",
+
+        "acorn": "npm:acorn",
+        "acorn-walk": "npm:acorn-walk",
+        "es-module-lexer": "npm:es-module-lexer",
+
+        "fast-xml-parser": "npm:fast-xml-parser",
+
+        "p-queue": "npm:p-queue",
+        "p-limit": "npm:p-limit",
+
+        "normalize-url": "npm:normalize-url",
+        "tldts": "npm:tldts",
+
+        "robots-parser": "npm:robots-parser",
+
+        "xxhash-wasm": "npm:xxhash-wasm",
+
+        "mime-types": "npm:mime-types",
+        "file-type": "npm:file-type",
+
+        "tar-stream": "npm:tar-stream",
+        "fflate": "npm:fflate",
+
+        "p-retry": "npm:p-retry",
+        "ky": "npm:ky",
+
+        "consola": "npm:consola",
+        "cli-progress": "npm:cli-progress"
+    },
+    "tasks": {
+        "clone": "deno run --allow-net --allow-read --allow-write --allow-env --allow-run mod.ts"
+    }
+}

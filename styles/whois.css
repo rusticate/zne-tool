@@ -1,0 +1,87 @@
+_whoisscreen {
+    layout: vertical;
+    align: center middle;
+    background: $bg;
+}
+
+#whois-header {
+    align: center top;
+    width: 100%;
+    height: auto;
+    margin: 1 0 0 0;
+}
+
+#whois-header > Label {
+    align: center top;
+    width: 100%;
+    text-align: center;
+}
+
+#whois-subtitle {
+    width: 100%;
+    text-align: center;
+    color: $accent2;
+    text-style: bold;
+    margin: 0 0 1 0;
+}
+
+#whois-body {
+    width: 100%;
+    height: 1fr;
+    padding: 0 2;
+    scrollbar-size: 1 1;
+}
+
+#whois-domain-label {
+    width: 100%;
+    color: $muted-2;
+    text-style: bold;
+    margin-bottom: 0;
+}
+
+#whois-domain {
+    width: 100%;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+    margin-bottom: 1;
+}
+
+#whois-domain:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#whois-domain .input--placeholder {
+    color: $muted;
+}
+
+#whois-btn-row {
+    width: 100%;
+    height: 3;
+    margin-bottom: 1;
+}
+
+#whois-btn-row > Button {
+    margin: 0 1;
+}
+
+#whois-output {
+    width: 100%;
+    margin-top: 1;
+    color: $output-text;
+}
+
+#whois-footer {
+    dock: bottom;
+    width: 100%;
+    height: auto;
+    padding: 0 0 1 2;
+}
+
+#whois-back-hint {
+    text-align: left;
+    color: $muted;
+}

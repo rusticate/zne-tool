@@ -1,0 +1,98 @@
+_dnsscreen {
+    layout: vertical;
+    align: center middle;
+    background: $bg;
+}
+
+#dns-header {
+    align: center top;
+    width: 100%;
+    height: auto;
+    margin: 1 0 0 0;
+}
+
+#dns-header > Label {
+    align: center top;
+    width: 100%;
+    text-align: center;
+}
+
+#dns-subtitle {
+    width: 100%;
+    text-align: center;
+    color: $accent2;
+    text-style: bold;
+    margin: 0 0 1 0;
+}
+
+#dns-body {
+    width: 100%;
+    height: 1fr;
+    padding: 0 2;
+    scrollbar-size: 1 1;
+}
+
+#dns-domain-label {
+    width: 100%;
+    color: $muted-2;
+    text-style: bold;
+    margin-bottom: 0;
+}
+
+#dns-domain {
+    width: 100%;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+    margin-bottom: 1;
+}
+
+#dns-domain:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#dns-domain .input--placeholder {
+    color: $muted;
+}
+
+#dns-opts-row {
+    width: 100%;
+    height: 3;
+    margin-bottom: 1;
+}
+
+#dns-record-type {
+    width: 100%;
+    height: 3;
+}
+
+#dns-btn-row {
+    width: 100%;
+    height: 3;
+    margin-bottom: 1;
+}
+
+#dns-btn-row > Button {
+    margin: 0 1;
+}
+
+#dns-output {
+    width: 100%;
+    margin-top: 1;
+    color: $output-text;
+}
+
+#dns-footer {
+    dock: bottom;
+    width: 100%;
+    height: auto;
+    padding: 0 0 1 2;
+}
+
+#dns-back-hint {
+    text-align: left;
+    color: $muted;
+}

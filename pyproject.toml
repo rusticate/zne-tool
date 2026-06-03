@@ -3,7 +3,7 @@ name = "zne-tool"
 version = "0.0.1"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "colorama>=0.4.6",
     "msgspec>=0.21.1",
@@ -11,9 +11,12 @@ dependencies = [
     "textual",
     "uvloop>=0.22.1",
     "ddgs>=7.0.0",
-    "httpx[http2]>=0.27.0",
+    "wreq",
     "qrcode>=7.4.2",
     "Pillow>=10.0.0",
+    "dnspython>=2.8.0",
+    "python-whois>=0.9.6",
+    "deno>=2.8.1",
 ]
 
 [project.scripts]

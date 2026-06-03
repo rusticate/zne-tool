@@ -1,0 +1,87 @@
+_ipscreen {
+    layout: vertical;
+    align: center middle;
+    background: $bg;
+}
+
+#ip-header {
+    align: center top;
+    width: 100%;
+    height: auto;
+    margin: 1 0 0 0;
+}
+
+#ip-header > Label {
+    align: center top;
+    width: 100%;
+    text-align: center;
+}
+
+#ip-subtitle {
+    width: 100%;
+    text-align: center;
+    color: $accent2;
+    text-style: bold;
+    margin: 0 0 1 0;
+}
+
+#ip-body {
+    width: 100%;
+    height: 1fr;
+    padding: 0 2;
+    scrollbar-size: 1 1;
+}
+
+#ip-target-label {
+    width: 100%;
+    color: $muted-2;
+    text-style: bold;
+    margin-bottom: 0;
+}
+
+#ip-target {
+    width: 100%;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+    margin-bottom: 1;
+}
+
+#ip-target:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#ip-target .input--placeholder {
+    color: $muted;
+}
+
+#ip-btn-row {
+    width: 100%;
+    height: 3;
+    margin-bottom: 1;
+}
+
+#ip-btn-row > Button {
+    margin: 0 1;
+}
+
+#ip-output {
+    width: 100%;
+    margin-top: 1;
+    color: $output-text;
+}
+
+#ip-footer {
+    dock: bottom;
+    width: 100%;
+    height: auto;
+    padding: 0 0 1 2;
+}
+
+#ip-back-hint {
+    text-align: left;
+    color: $muted;
+}

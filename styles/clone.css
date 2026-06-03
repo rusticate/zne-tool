@@ -1,0 +1,229 @@
+_clonescreen {
+    layout: vertical;
+    align: center middle;
+    background: $bg;
+}
+
+#clone-header {
+    align: center top;
+    width: 100%;
+    height: auto;
+    margin: 1 0 0 0;
+}
+
+#clone-header > Label {
+    align: center top;
+    width: 100%;
+    text-align: center;
+}
+
+#clone-subtitle {
+    width: 100%;
+    text-align: center;
+    color: $accent2;
+    text-style: bold;
+    margin: 0 0 1 0;
+}
+
+#clone-body {
+    width: 100%;
+    height: 1fr;
+    padding: 0 2;
+}
+
+#clone-output-area {
+    width: 50%;
+    height: 100%;
+    border: tall $border;
+    background: $input-bg;
+    padding: 1 1;
+    scrollbar-size: 1 1;
+}
+
+#clone-controls {
+    width: 50%;
+    height: 100%;
+    padding: 0 2;
+    scrollbar-size: 1 1;
+}
+
+#clone-url {
+    width: 100%;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+}
+
+#clone-url:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#clone-url .input--placeholder {
+    color: $muted;
+}
+
+#clone-output {
+    width: 100%;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+    margin-top: 1;
+}
+
+#clone-output:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#clone-output .input--placeholder {
+    color: $muted;
+}
+
+#clone-depth {
+    width: 100%;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+    margin-top: 1;
+}
+
+#clone-depth:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#clone-depth .input--placeholder {
+    color: $muted;
+}
+
+#clone-concurrency {
+    width: 100%;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+    margin-top: 1;
+}
+
+#clone-concurrency:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#clone-concurrency .input--placeholder {
+    color: $muted;
+}
+
+#clone-wait {
+    width: 100%;
+    height: 3;
+    background: $input-bg;
+    border: solid $border;
+    padding: 0 2;
+    color: $fg;
+    margin-top: 1;
+}
+
+#clone-wait:focus {
+    border: solid $accent;
+    background: $input-bg-focus;
+}
+
+#clone-wait .input--placeholder {
+    color: $muted;
+}
+
+#clone-toggle-row,
+#clone-toggle-row-2 {
+    width: 100%;
+    height: 3;
+    padding: 0 1;
+    align: left middle;
+}
+
+#clone-robots-label,
+#clone-renderer-label {
+    color: $muted-2;
+    padding: 0 1;
+}
+
+#clone-btn-row {
+    width: 100%;
+    height: 3;
+    margin-top: 1;
+}
+
+#clone-btn-row > Button {
+    margin: 0 1 0 0;
+}
+
+#clone-progress {
+    width: 100%;
+    height: 1;
+    margin-top: 1;
+    background: $input-bg;
+    color: $accent;
+}
+
+#clone-progress-label {
+    width: 100%;
+    color: $accent2;
+}
+
+#clone-result {
+    width: 100%;
+    margin-top: 1;
+    color: $output-text;
+}
+
+#clone-footer {
+    dock: bottom;
+    width: 100%;
+    height: auto;
+    padding: 0 0 1 2;
+}
+
+#clone-back-hint {
+    text-align: left;
+    color: $muted;
+}
+
+/* dep install modal */
+
+#dep-install-modal {
+    layout: vertical;
+    align: center middle;
+    width: 50;
+    height: auto;
+    padding: 2 4;
+    background: $bg;
+    border: solid $accent;
+}
+
+#dep-install-title {
+    width: 100%;
+    text-align: center;
+    color: $accent;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+#dep-install-bar {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 1;
+}
+
+#dep-install-info {
+    width: 100%;
+    text-align: center;
+    color: $muted;
+}

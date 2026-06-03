@@ -1,6 +1,8 @@
 from __future__ import annotations
+
 import asyncio
 from pathlib import Path
+
 from rich.text import Text
 from textual.app import ComposeResult
 from textual.containers import Horizontal, Vertical, VerticalScroll
@@ -172,6 +174,10 @@ class _codecscreen(Screen):
                 yield Label("── HASH FILE ──", id="codec-file-divider-label")
             with Horizontal(id="codec-file-pick-row"):
                 yield _pyfiltertree("/home", id="codec-file-tree")
+            yield Input(
+                placeholder="file path (pick above or type)",
+                id="codec-file-input",
+            )
             with Horizontal(id="codec-file-hash-row"):
                 yield Select(
                     _HASH_OPTIONS,
@@ -203,7 +209,6 @@ class _codecscreen(Screen):
         self._hash_output = self.query_one("#codec-hash-output", Label)
         self._file_hash_output = self.query_one("#codec-file-hash-output", Label)
         self._file_tree = self.query_one("#codec-file-tree", _pyfiltertree)
-        self._file_input = self.query_one("#codec-file-input", Input)
         self.run_worker(self._animate_header())
 
     async def _animate_header(self) -> None:
@@ -278,7 +283,7 @@ class _codecscreen(Screen):
         self, event: DirectoryTree.FileSelected
     ) -> None:
         if event.path:
-            self._file_input.value = str(event.path)
+            self.query_one("#codec-file-input", Input).value = str(event.path)
 
     async def _do_file_hash(self) -> None:
         path = self.query_one("#codec-file-input", Input).value.strip()

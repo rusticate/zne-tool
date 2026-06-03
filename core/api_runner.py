@@ -1,54 +1,20 @@
 from __future__ import annotations
 
-_client = None
-_methods = (
-    "GET",
-    "POST",
-    "PUT",
-    "PATCH",
-    "DELETE",
-    "HEAD",
-    "OPTIONS",
-)
-
-
-def _get_client():
-    global _client
-    if _client is None:
-        from httpx import (
-            AsyncClient,
-            Limits,
-            Timeout,
-        )
-
-        _client = AsyncClient(
-            http2=True,
-            timeout=Timeout(
-                connect=5.0,
-                read=30.0,
-                write=10.0,
-                pool=5.0,
-            ),
-            limits=Limits(
-                max_connections=100,
-                max_keepalive_connections=20,
-            ),
-            follow_redirects=True,
-        )
-    return _client
-
-
-async def close_client() -> None:
-    global _client
-    if _client is not None:
-        await _client.aclose()
-        _client = None
+from core.http import METHOD_MAP, get_client
 
 
 async def execute(entry) -> dict:
+    from wreq import (
+        ConnectionError,
+        RequestError,
+        TimeoutError,
+        TlsError,
+    )
+
     from core.api_client import parse_response
 
-    if entry.method not in _methods:
+    method = METHOD_MAP.get(entry.method)
+    if method is None:
         return {
             "status": 0,
             "headers": {},
@@ -56,40 +22,34 @@ async def execute(entry) -> dict:
         }
 
     headers = dict(entry.headers)
+    kwargs = {}
 
     if entry.auth_type == "bearer" and entry.auth_value:
-        headers["Authorization"] = f"Bearer {entry.auth_value}"
+        kwargs["bearer_auth"] = entry.auth_value
     elif entry.auth_type == "basic" and entry.auth_value:
-        import base64
-
-        encoded = base64.b64encode(entry.auth_value.encode()).decode()
-        headers["Authorization"] = f"Basic {encoded}"
+        parts = entry.auth_value.split(":", 1)
+        if len(parts) == 2:
+            kwargs["basic_auth"] = (parts[0], parts[1])
+        else:
+            headers["Authorization"] = f"Basic {entry.auth_value}"
     elif entry.auth_type == "custom" and entry.auth_value:
-        headers["Authorization"] = entry.auth_value
+        kwargs["auth"] = entry.auth_value
 
-    data = (
-        entry.body if entry.body and entry.method in ("POST", "PUT", "PATCH") else None
-    )
+    if entry.body and entry.method in ("POST", "PUT", "PATCH"):
+        kwargs["body"] = entry.body
 
-    client = _get_client()
+    client = await get_client()
 
     try:
-        resp = await client.request(
-            method=entry.method,
-            url=entry.url,
-            headers=headers,
-            content=data,
-        )
-        status = resp.status_code
+        resp = await client.request(method, entry.url, headers=headers, **kwargs)
+        status = resp.status.as_int()
         resp_headers = dict(resp.headers)
-        raw = resp.content
-    except Exception as e:
+        if "json" in resp_headers.get("content-type", ""):
+            body = parse_response(await resp.bytes())
+        else:
+            body = await resp.text()
+        await resp.close()
+    except (ConnectionError, TimeoutError, TlsError, RequestError) as e:
         return {"status": 0, "headers": {}, "body": str(e)}
-
-    content_type = resp_headers.get("content-type", "")
-    if "json" in content_type:
-        body = parse_response(raw)
-    else:
-        body = raw.decode("utf-8", errors="replace")
 
     return {"status": status, "headers": resp_headers, "body": body}
