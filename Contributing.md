@@ -7,7 +7,7 @@
 <h3 align="center">setup</h3>
 
 ```bash
-git clone https://github.com/your-repo/zne-tool.git
+git clone https://github.com/fuhnut/zne-tool.git
 cd zne-tool
 uv sync
 ```
@@ -66,5 +66,5 @@ zne-tool/
 <h3 align="center">pull requests</h3>
 
 <p align="center">
-  fork → branch → changes → <a href="https://github.com/your-repo/zne-tool/compare">open a pr</a>
+  fork → branch → changes → <a href="https://github.com/fuhnut/zne-tool/compare">open a pr</a>
 </p>
